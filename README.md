@@ -7,6 +7,7 @@ Field-tested AI agent skills, published regularly. Each skill is a reusable play
 | Skill | What it does |
 | --- | --- |
 | [sanitize-before-publish](skills/sanitize-before-publish/SKILL.md) | Peer-review checklist that strips identifiers and unverified claims before a skill ships |
+| [five-specialist-review](skills/five-specialist-review/SKILL.md) | Independent reviewers with veto power for batch work, plus a final reviewer against a benchmark |
 
 ## Publishing rules
 
