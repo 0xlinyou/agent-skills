@@ -9,6 +9,8 @@ Field-tested AI agent skills, published regularly. Each skill is a reusable play
 | [sanitize-before-publish](skills/sanitize-before-publish/SKILL.md) | Peer-review checklist that strips identifiers and unverified claims before a skill ships |
 | [five-specialist-review](skills/five-specialist-review/SKILL.md) | Independent reviewers with veto power for batch work, plus a final reviewer against a benchmark |
 
+| [verify-free-quota-offers](skills/verify-free-quota-offers/SKILL.md) | Vet free AI/compute offers on official pages before recommending: stability, fit, spendable scope, reclaim rules |
+
 ## Publishing rules
 
 1. Proven in real use first. No theory-only skills.
