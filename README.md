@@ -11,6 +11,8 @@ Field-tested AI agent skills, published regularly. Each skill is a reusable play
 
 | [verify-free-quota-offers](skills/verify-free-quota-offers/SKILL.md) | Vet free AI/compute offers on official pages before recommending: stability, fit, spendable scope, reclaim rules |
 
+| [rules-as-code-gates](skills/rules-as-code-gates/SKILL.md) | Countable rules go in a gate script that fails before production; semantic rules stay with a reviewer |
+
 ## Publishing rules
 
 1. Proven in real use first. No theory-only skills.
