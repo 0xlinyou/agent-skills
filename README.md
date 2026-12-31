@@ -13,6 +13,8 @@ Field-tested AI agent skills, published regularly. Each skill is a reusable play
 
 | [rules-as-code-gates](skills/rules-as-code-gates/SKILL.md) | Countable rules go in a gate script that fails before production; semantic rules stay with a reviewer |
 
+| [read-back-verification](skills/read-back-verification/SKILL.md) | "Tool said success" is not done: read the result back from its destination, item by item, before claiming it |
+
 ## Publishing rules
 
 1. Proven in real use first. No theory-only skills.
