@@ -17,6 +17,8 @@ Field-tested AI agent skills, published regularly. Each skill is a reusable play
 
 | [subagent-report-contracts](skills/subagent-report-contracts/SKILL.md) | Pin subagent report formats before dispatch; producer self-validates, rejections are loud and owned |
 
+| [flat-dispatch-no-relay](skills/flat-dispatch-no-relay/SKILL.md) | Remove the relay coordinator: lead dispatches and receives directly, silence has a deadline |
+
 ## Publishing rules
 
 1. Proven in real use first. No theory-only skills.
